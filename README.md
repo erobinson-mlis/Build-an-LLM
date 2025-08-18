@@ -1,2 +1,2 @@
 # Build-an-LLM
-This repository contains files for building an LLM from scratch, using Sebastian Raschka's book publishing by Manning Press. 
+This repository contains files on building an LLM from scratch, using Sebastian Raschka's book publishing by Manning Press. 
